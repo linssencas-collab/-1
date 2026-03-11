@@ -1,0 +1,15 @@
+<!DOCKTYPE html>
+<html>
+<head>
+<title>Mijn eerste website</title>
+</head>
+
+<body>
+
+<h1Hallo wereld!</h1>
+<p>Dit is mijn eerste website.</p>
+
+<button onclick="alert('Hallo!')">klik mij</button>
+
+</body>
+</html>
